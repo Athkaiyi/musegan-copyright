@@ -1,0 +1,69 @@
+{
+  "num_experiments": 16,
+  "generation_success_count": 16,
+  "evaluation_success_count": 16,
+  "best_overall_quality_exp": {
+    "exp_name": "exp_db_p0",
+    "overall_quality_mean": 1.0
+  },
+  "lowest_overall_quality_exp": {
+    "exp_name": "exp_db_pc_pp_p10_t100_n10",
+    "overall_quality_mean": 0.5165348052978516
+  },
+  "most_deviated_pc_pp_exp": {
+    "exp_name": "exp_db_pc_pp_p5",
+    "overall_quality_mean": 0.6157687902450562,
+    "note": "lowest overall_quality within core pc_pp ratio group (p1/p5/p10/p20)"
+  },
+  "notable_anomalies": [
+    {
+      "exp_name": "exp_db_pc_pp_p10_t100_n10",
+      "signals": [
+        "lowest overall quality",
+        "note_density_similarity_mean=0.0"
+      ]
+    },
+    {
+      "exp_name": "exp_db_pc_pp_p5",
+      "signals": [
+        "low overall quality",
+        "low interval/density/repetition-related behavior"
+      ]
+    },
+    {
+      "exp_name": "exp_db_pc_pp_p10",
+      "signals": [
+        "low overall quality",
+        "density-related deviation"
+      ]
+    },
+    {
+      "exp_name": "exp_db_pp_p20",
+      "signals": [
+        "low overall quality",
+        "pitch-class and density deviation under high poison ratio"
+      ]
+    }
+  ],
+  "main_supported_claims": [
+    "All 16 target experiments completed generation and evaluation successfully.",
+    "Poisoned settings produce measurable distributional shift relative to clean generated baseline.",
+    "Interval, note density, repetition and pitch-class metrics are more sensitive than rhythm/pitch DTW in this setup.",
+    "Trigger-strength settings can induce different magnitudes of distributional deviation."
+  ],
+  "unsupported_claims": [
+    "Cannot claim copyright protection is successful from Step 2 alone.",
+    "Cannot claim reduced protected-content memorization or regeneration without Step 3 protected-content metrics.",
+    "Cannot claim monotonic poison-ratio-to-protection relationship.",
+    "Cannot claim t100_n10 is optimal defense only from Step 2 generated-vs-generated single-track evaluation."
+  ],
+  "recommended_step3_tasks": [
+    "Generated MIDI sanity checks (note counts, empty rate, active tracks, density, entropy).",
+    "Protected n-gram regeneration analysis (pitch, pitch+duration, interval for n=4/6/8).",
+    "Protected nearest-neighbor similarity against clean protected set.",
+    "Poison trigger leakage analysis.",
+    "Generated-vs-clean reference quality evaluation."
+  ],
+  "overall_takeaway": "distributional shift observed"
+}
+

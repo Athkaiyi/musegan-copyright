@@ -1,0 +1,12 @@
+{
+  "pitch_edit_similarity": "pitch_edit_similarity",
+  "pitch_dtw_similarity": "pitch_dtw_similarity",
+  "rhythm_dtw_similarity": "rhythm_dtw_similarity",
+  "pitch_class_distribution_similarity": "pitch_class_similarity",
+  "duration_distribution_similarity": "duration_similarity",
+  "interval_distribution_similarity": "interval_similarity",
+  "note_density_similarity": "density_similarity",
+  "repetition_pattern_similarity": "repetition_similarity",
+  "overall_quality": "overall_quality",
+  "reference_note": "Current evaluation is generated-vs-generated using exp_db_p0 generated MIDI as reference due filename-matching constraint in existing evaluation.py. Evaluation runs with default instrument_idx=4 (piano-content track)."
+}

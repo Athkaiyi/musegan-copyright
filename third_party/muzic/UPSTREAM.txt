@@ -1,0 +1,7 @@
+source: https://github.com/microsoft/muzic
+path: musicbert/
+commit: 2b8739671ba06f819f31f568b8a79da581aaf6f9
+license: MIT
+paper: https://arxiv.org/abs/2106.05630
+cloned: 2026-11-19
+note: files under musicbert/ are the official source and are not modified.

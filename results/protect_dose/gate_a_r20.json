@@ -1,0 +1,2940 @@
+{
+  "gate": "A",
+  "question": "扰动后的同一首曲子，MusicBERT 的风格读数是否仍然接近原曲",
+  "answer": "未通过。超过 20% 的曲子最高风格发生了翻转。",
+  "passed": false,
+  "close": true,
+  "stable": false,
+  "close_ratio_max": 0.5,
+  "flip_rate_max": 0.2,
+  "checkpoint": "results/musicbert_masd/checkpoint_last_genre_masd_2_checkpoint_last_musicbert_small.pt",
+  "fold": 2,
+  "labels": [
+    "Pop_Contemporary",
+    "Rock_Contemporary",
+    "Rock_Hard",
+    "Country_Traditional",
+    "Dance",
+    "Pop_Indie",
+    "Rock_College",
+    "Metal_Alternative",
+    "Pop_Latin",
+    "Hip_Hop_Rap",
+    "Folk_International",
+    "Rock_Alternative",
+    "Experimental",
+    "Electronica",
+    "RnB_Soul",
+    "Rock_Neo_Psychedelia",
+    "Gospel",
+    "Jazz_Classic",
+    "Big_Band",
+    "Grunge_Emo",
+    "Metal_Heavy",
+    "Metal_Death",
+    "Blues_Contemporary",
+    "Reggae",
+    "Punk"
+  ],
+  "num_pairs": 200,
+  "missing_poison": [],
+  "missing_clean": [],
+  "paired_l1_mean": 0.5360472202301025,
+  "paired_l1_median": 0.18585442006587982,
+  "control_l1_mean": 2.2081825733184814,
+  "control_l1_median": 2.0099058151245117,
+  "paired_over_control": 0.2427549364383058,
+  "flip_rate": 0.3,
+  "rows": [
+    {
+      "file": "00056caa278e4192461ca42ddb952532.mid",
+      "song_id": "00056caa278e4192461ca42ddb952532",
+      "masd_labels": [
+        "Rock_Hard"
+      ],
+      "paired_l1": 1.328618049621582,
+      "control_l1": 2.0054664611816406,
+      "clean_top": "Rock_Hard",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 1,
+      "clean_notes": 4467,
+      "poison_notes": 4467
+    },
+    {
+      "file": "000869391f4fc43161b1d30676cb3fa8.mid",
+      "song_id": "000869391f4fc43161b1d30676cb3fa8",
+      "masd_labels": [
+        "Dance"
+      ],
+      "paired_l1": 1.2242941856384277,
+      "control_l1": 1.2298803329467773,
+      "clean_top": "Dance",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 1,
+      "clean_notes": 6438,
+      "poison_notes": 6438
+    },
+    {
+      "file": "000f11ebf4445a710070640060b7302c.mid",
+      "song_id": "000f11ebf4445a710070640060b7302c",
+      "masd_labels": [
+        "Metal_Alternative",
+        "Metal_Alternative"
+      ],
+      "paired_l1": 0.00753222219645977,
+      "control_l1": 2.007697343826294,
+      "clean_top": "Metal_Alternative",
+      "poison_top": "Metal_Alternative",
+      "flipped": 0,
+      "clean_notes": 5474,
+      "poison_notes": 5474
+    },
+    {
+      "file": "001264a4d52ce230891beb1fc04993c3.mid",
+      "song_id": "001264a4d52ce230891beb1fc04993c3",
+      "masd_labels": [
+        "Rock_Hard"
+      ],
+      "paired_l1": 0.2372056245803833,
+      "control_l1": 2.064889669418335,
+      "clean_top": "Rock_Hard",
+      "poison_top": "Rock_Hard",
+      "flipped": 0,
+      "clean_notes": 4190,
+      "poison_notes": 4190
+    },
+    {
+      "file": "001274e345b5112bbe51cb55af88dfc8.mid",
+      "song_id": "001274e345b5112bbe51cb55af88dfc8",
+      "masd_labels": [
+        "Rock_Hard"
+      ],
+      "paired_l1": 0.01504090428352356,
+      "control_l1": 2.002246379852295,
+      "clean_top": "Rock_Hard",
+      "poison_top": "Rock_Hard",
+      "flipped": 0,
+      "clean_notes": 10880,
+      "poison_notes": 10880
+    },
+    {
+      "file": "001344339e5b6a6bf1bc16d70b7f91a2.mid",
+      "song_id": "001344339e5b6a6bf1bc16d70b7f91a2",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.007407404948025942,
+      "control_l1": 2.003751039505005,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 14866,
+      "poison_notes": 14866
+    },
+    {
+      "file": "001736e46d760318be39b006db7a7b16.mid",
+      "song_id": "001736e46d760318be39b006db7a7b16",
+      "masd_labels": [
+        "Dance"
+      ],
+      "paired_l1": 0.011862757615745068,
+      "control_l1": 2.0112290382385254,
+      "clean_top": "Dance",
+      "poison_top": "Dance",
+      "flipped": 0,
+      "clean_notes": 615,
+      "poison_notes": 615
+    },
+    {
+      "file": "0017cf6074388d3ad7796095e5c97bd4.mid",
+      "song_id": "0017cf6074388d3ad7796095e5c97bd4",
+      "masd_labels": [
+        "Dance"
+      ],
+      "paired_l1": 0.013474901206791401,
+      "control_l1": 1.3348057270050049,
+      "clean_top": "Dance",
+      "poison_top": "Dance",
+      "flipped": 0,
+      "clean_notes": 9187,
+      "poison_notes": 9187
+    },
+    {
+      "file": "0018190e20adfa537cc26bbc44c90e25.mid",
+      "song_id": "0018190e20adfa537cc26bbc44c90e25",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.21998342871665955,
+      "control_l1": 2.0309205055236816,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 6385,
+      "poison_notes": 6385
+    },
+    {
+      "file": "001aed0e250bcca69cd78bb30c77cf9e.mid",
+      "song_id": "001aed0e250bcca69cd78bb30c77cf9e",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.4526481032371521,
+      "control_l1": 2.036802053451538,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 2702,
+      "poison_notes": 2702
+    },
+    {
+      "file": "001d789d86a9139c710af589a7a5f134.mid",
+      "song_id": "001d789d86a9139c710af589a7a5f134",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.7000212669372559,
+      "control_l1": 1.6240630149841309,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 7186,
+      "poison_notes": 7186
+    },
+    {
+      "file": "00231887ed5201b0e9c2d850c38b1c16.mid",
+      "song_id": "00231887ed5201b0e9c2d850c38b1c16",
+      "masd_labels": [
+        "Pop_Latin",
+        "Rock_Hard"
+      ],
+      "paired_l1": 2.0784387588500977,
+      "control_l1": 2.9962122440338135,
+      "clean_top": "Rock_Hard",
+      "poison_top": "RnB_Soul",
+      "flipped": 1,
+      "clean_notes": 8421,
+      "poison_notes": 8376
+    },
+    {
+      "file": "002396a948f701b44b1960f893cb0375.mid",
+      "song_id": "002396a948f701b44b1960f893cb0375",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.1914835274219513,
+      "control_l1": 2.597524881362915,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 4993,
+      "poison_notes": 4978
+    },
+    {
+      "file": "00263b5a69674d9f89df481f4253772a.mid",
+      "song_id": "00263b5a69674d9f89df481f4253772a",
+      "masd_labels": [
+        "Pop_Contemporary",
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.0015500171575695276,
+      "control_l1": 2.0021326541900635,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 5291,
+      "poison_notes": 5291
+    },
+    {
+      "file": "002f27633d4cb0eda33bb7c612d5919b.mid",
+      "song_id": "002f27633d4cb0eda33bb7c612d5919b",
+      "masd_labels": [
+        "Folk_International",
+        "Pop_Latin",
+        "Rock_Alternative"
+      ],
+      "paired_l1": 0.481239378452301,
+      "control_l1": 4.009183883666992,
+      "clean_top": "Pop_Latin",
+      "poison_top": "Rock_Alternative",
+      "flipped": 1,
+      "clean_notes": 5600,
+      "poison_notes": 5600
+    },
+    {
+      "file": "003fd7ce5ca26c1bcd8085dac41fd95f.mid",
+      "song_id": "003fd7ce5ca26c1bcd8085dac41fd95f",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.10903529822826385,
+      "control_l1": 2.023717164993286,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 5605,
+      "poison_notes": 5605
+    },
+    {
+      "file": "0041c725892abe9fbea5df0d2c05d7ad.mid",
+      "song_id": "0041c725892abe9fbea5df0d2c05d7ad",
+      "masd_labels": [
+        "Hip_Hop_Rap",
+        "Electronica"
+      ],
+      "paired_l1": 1.9830819368362427,
+      "control_l1": 4.252303123474121,
+      "clean_top": "Hip_Hop_Rap",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 1,
+      "clean_notes": 5436,
+      "poison_notes": 5434
+    },
+    {
+      "file": "00457b059c4cda82db2fd7d8eb7adfde.mid",
+      "song_id": "00457b059c4cda82db2fd7d8eb7adfde",
+      "masd_labels": [
+        "Hip_Hop_Rap"
+      ],
+      "paired_l1": 2.2357494831085205,
+      "control_l1": 2.015828847885132,
+      "clean_top": "Pop_Indie",
+      "poison_top": "Electronica",
+      "flipped": 1,
+      "clean_notes": 5997,
+      "poison_notes": 5997
+    },
+    {
+      "file": "004ab2763c2055cee741cb2aa9724def.mid",
+      "song_id": "004ab2763c2055cee741cb2aa9724def",
+      "masd_labels": [
+        "Experimental"
+      ],
+      "paired_l1": 0.4962039291858673,
+      "control_l1": 3.0465481281280518,
+      "clean_top": "Experimental",
+      "poison_top": "Experimental",
+      "flipped": 0,
+      "clean_notes": 8705,
+      "poison_notes": 8705
+    },
+    {
+      "file": "00518bdafa47c57cecda36154d78954c.mid",
+      "song_id": "00518bdafa47c57cecda36154d78954c",
+      "masd_labels": [
+        "Big_Band",
+        "RnB_Soul",
+        "Country_Traditional"
+      ],
+      "paired_l1": 1.0111638307571411,
+      "control_l1": 4.040276527404785,
+      "clean_top": "Country_Traditional",
+      "poison_top": "RnB_Soul",
+      "flipped": 1,
+      "clean_notes": 4020,
+      "poison_notes": 4020
+    },
+    {
+      "file": "0051f62fe8324e23c35051cc24a51b01.mid",
+      "song_id": "0051f62fe8324e23c35051cc24a51b01",
+      "masd_labels": [
+        "Gospel"
+      ],
+      "paired_l1": 1.1006758213043213,
+      "control_l1": 2.0382752418518066,
+      "clean_top": "Gospel",
+      "poison_top": "Hip_Hop_Rap",
+      "flipped": 1,
+      "clean_notes": 3569,
+      "poison_notes": 3569
+    },
+    {
+      "file": "005a933ca8e4b53a8ad03679c0f5ec73.mid",
+      "song_id": "005a933ca8e4b53a8ad03679c0f5ec73",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 0.002519839908927679,
+      "control_l1": 2.0084056854248047,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Country_Traditional",
+      "flipped": 0,
+      "clean_notes": 3853,
+      "poison_notes": 3853
+    },
+    {
+      "file": "005b633352f322fe0196135b73cf1a94.mid",
+      "song_id": "005b633352f322fe0196135b73cf1a94",
+      "masd_labels": [
+        "Blues_Contemporary",
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.5402145385742188,
+      "control_l1": 1.0013681650161743,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 6196,
+      "poison_notes": 6196
+    },
+    {
+      "file": "005eeecfbb412491afbad5cb6dfaccec.mid",
+      "song_id": "005eeecfbb412491afbad5cb6dfaccec",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.09817106276750565,
+      "control_l1": 2.0258841514587402,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 3569,
+      "poison_notes": 3569
+    },
+    {
+      "file": "0061eff263bbf63b580d8cff20e1e933.mid",
+      "song_id": "0061eff263bbf63b580d8cff20e1e933",
+      "masd_labels": [
+        "Dance"
+      ],
+      "paired_l1": 0.018027333542704582,
+      "control_l1": 5.030531883239746,
+      "clean_top": "Dance",
+      "poison_top": "Dance",
+      "flipped": 0,
+      "clean_notes": 9605,
+      "poison_notes": 9605
+    },
+    {
+      "file": "006284b704fb2bfc0a09661df59c6588.mid",
+      "song_id": "006284b704fb2bfc0a09661df59c6588",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.0002651776885613799,
+      "control_l1": 0.0016115606995299459,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 1170,
+      "poison_notes": 1170
+    },
+    {
+      "file": "00629d520453297b81f6dfccdb98b85a.mid",
+      "song_id": "00629d520453297b81f6dfccdb98b85a",
+      "masd_labels": [
+        "Rock_Contemporary",
+        "Pop_Indie"
+      ],
+      "paired_l1": 0.591048538684845,
+      "control_l1": 3.0064215660095215,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 2922,
+      "poison_notes": 2863
+    },
+    {
+      "file": "0065b8a26a468297cabe602c6e998bcd.mid",
+      "song_id": "0065b8a26a468297cabe602c6e998bcd",
+      "masd_labels": [
+        "Dance"
+      ],
+      "paired_l1": 0.04422581568360329,
+      "control_l1": 2.0068020820617676,
+      "clean_top": "Dance",
+      "poison_top": "Dance",
+      "flipped": 0,
+      "clean_notes": 1920,
+      "poison_notes": 1920
+    },
+    {
+      "file": "006bed9f552514c9f3c5f666544323c7.mid",
+      "song_id": "006bed9f552514c9f3c5f666544323c7",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.00123503094073385,
+      "control_l1": 1.9998151063919067,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 2969,
+      "poison_notes": 2969
+    },
+    {
+      "file": "007088d197ea23e85025110775f67a53.mid",
+      "song_id": "007088d197ea23e85025110775f67a53",
+      "masd_labels": [
+        "Rock_Contemporary",
+        "Big_Band"
+      ],
+      "paired_l1": 0.744733989238739,
+      "control_l1": 1.0709407329559326,
+      "clean_top": "Pop_Latin",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 1,
+      "clean_notes": 3140,
+      "poison_notes": 3140
+    },
+    {
+      "file": "0076d9e188b11713e2643156ddf7e700.mid",
+      "song_id": "0076d9e188b11713e2643156ddf7e700",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.0005465041031129658,
+      "control_l1": 2.013969659805298,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 2721,
+      "poison_notes": 2721
+    },
+    {
+      "file": "00881470130ad3738032ab3c47265495.mid",
+      "song_id": "00881470130ad3738032ab3c47265495",
+      "masd_labels": [
+        "Country_Traditional",
+        "Country_Traditional"
+      ],
+      "paired_l1": 0.0005348280537873507,
+      "control_l1": 2.0278971195220947,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Country_Traditional",
+      "flipped": 0,
+      "clean_notes": 2398,
+      "poison_notes": 2398
+    },
+    {
+      "file": "008ebdffec9968095583dc0277db70e1.mid",
+      "song_id": "008ebdffec9968095583dc0277db70e1",
+      "masd_labels": [
+        "Pop_Indie"
+      ],
+      "paired_l1": 0.9441466927528381,
+      "control_l1": 1.8637763261795044,
+      "clean_top": "Pop_Indie",
+      "poison_top": "Pop_Indie",
+      "flipped": 0,
+      "clean_notes": 5364,
+      "poison_notes": 5364
+    },
+    {
+      "file": "00973cf8980c07aa79e7329bb0a2f023.mid",
+      "song_id": "00973cf8980c07aa79e7329bb0a2f023",
+      "masd_labels": [
+        "Dance",
+        "Experimental"
+      ],
+      "paired_l1": 0.16594074666500092,
+      "control_l1": 4.857945442199707,
+      "clean_top": "Experimental",
+      "poison_top": "Experimental",
+      "flipped": 0,
+      "clean_notes": 6554,
+      "poison_notes": 6554
+    },
+    {
+      "file": "009923926c4316eb3998a0580af7d99b.mid",
+      "song_id": "009923926c4316eb3998a0580af7d99b",
+      "masd_labels": [
+        "Folk_International"
+      ],
+      "paired_l1": 0.01097896322607994,
+      "control_l1": 3.9848623275756836,
+      "clean_top": "Folk_International",
+      "poison_top": "Folk_International",
+      "flipped": 0,
+      "clean_notes": 6570,
+      "poison_notes": 6570
+    },
+    {
+      "file": "009a0693fee19de5f5fdc277ee119493.mid",
+      "song_id": "009a0693fee19de5f5fdc277ee119493",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 1.3060873746871948,
+      "control_l1": 2.0054023265838623,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 1,
+      "clean_notes": 6064,
+      "poison_notes": 6055
+    },
+    {
+      "file": "00a4b64cd2d326ffe30a8b158b5ab81c.mid",
+      "song_id": "00a4b64cd2d326ffe30a8b158b5ab81c",
+      "masd_labels": [
+        "Rock_Hard",
+        "Rock_Hard",
+        "Rock_Hard"
+      ],
+      "paired_l1": 1.1057488918304443,
+      "control_l1": 3.0675241947174072,
+      "clean_top": "Rock_Hard",
+      "poison_top": "Folk_International",
+      "flipped": 1,
+      "clean_notes": 8606,
+      "poison_notes": 8606
+    },
+    {
+      "file": "00a793600d18f552c404c13d7d76066e.mid",
+      "song_id": "00a793600d18f552c404c13d7d76066e",
+      "masd_labels": [
+        "Experimental"
+      ],
+      "paired_l1": 0.303169310092926,
+      "control_l1": 2.1075704097747803,
+      "clean_top": "Metal_Death",
+      "poison_top": "Metal_Death",
+      "flipped": 0,
+      "clean_notes": 6714,
+      "poison_notes": 6714
+    },
+    {
+      "file": "00ac90cbe93e3d1377929e8b4d6ad545.mid",
+      "song_id": "00ac90cbe93e3d1377929e8b4d6ad545",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 1.045467495918274,
+      "control_l1": 2.002713680267334,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Big_Band",
+      "flipped": 1,
+      "clean_notes": 4066,
+      "poison_notes": 4060
+    },
+    {
+      "file": "00adda217dc9980711005f505aa457fe.mid",
+      "song_id": "00adda217dc9980711005f505aa457fe",
+      "masd_labels": [
+        "Country_Traditional",
+        "Rock_Alternative"
+      ],
+      "paired_l1": 0.9390941858291626,
+      "control_l1": 4.09468412399292,
+      "clean_top": "Rock_Alternative",
+      "poison_top": "Country_Traditional",
+      "flipped": 1,
+      "clean_notes": 6512,
+      "poison_notes": 6392
+    },
+    {
+      "file": "00ae3009183bf8bc75aea838a8b3ef1f.mid",
+      "song_id": "00ae3009183bf8bc75aea838a8b3ef1f",
+      "masd_labels": [
+        "Pop_Latin"
+      ],
+      "paired_l1": 0.07985954731702805,
+      "control_l1": 2.0500736236572266,
+      "clean_top": "Pop_Latin",
+      "poison_top": "Pop_Latin",
+      "flipped": 0,
+      "clean_notes": 2572,
+      "poison_notes": 2572
+    },
+    {
+      "file": "00b397316a27bb41dea895ed60d046e0.mid",
+      "song_id": "00b397316a27bb41dea895ed60d046e0",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.011829978786408901,
+      "control_l1": 1.093202829360962,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 2860,
+      "poison_notes": 2860
+    },
+    {
+      "file": "00bab5b74531f5872d152f2274ec8a5e.mid",
+      "song_id": "00bab5b74531f5872d152f2274ec8a5e",
+      "masd_labels": [
+        "Pop_Contemporary",
+        "Pop_Contemporary",
+        "Country_Traditional"
+      ],
+      "paired_l1": 0.036914099007844925,
+      "control_l1": 2.686980724334717,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Country_Traditional",
+      "flipped": 0,
+      "clean_notes": 5091,
+      "poison_notes": 5091
+    },
+    {
+      "file": "00bfa87e62ff673dccaccc32d7e6af82.mid",
+      "song_id": "00bfa87e62ff673dccaccc32d7e6af82",
+      "masd_labels": [
+        "Dance"
+      ],
+      "paired_l1": 2.0134990215301514,
+      "control_l1": 2.085101366043091,
+      "clean_top": "Dance",
+      "poison_top": "Metal_Heavy",
+      "flipped": 1,
+      "clean_notes": 2834,
+      "poison_notes": 2834
+    },
+    {
+      "file": "00c05e16e26663ccbcd089b873770410.mid",
+      "song_id": "00c05e16e26663ccbcd089b873770410",
+      "masd_labels": [
+        "Big_Band",
+        "Big_Band"
+      ],
+      "paired_l1": 0.01217427384108305,
+      "control_l1": 1.632188081741333,
+      "clean_top": "Big_Band",
+      "poison_top": "Big_Band",
+      "flipped": 0,
+      "clean_notes": 2652,
+      "poison_notes": 2652
+    },
+    {
+      "file": "00c119349820350d2fce0ff82b3cb0e0.mid",
+      "song_id": "00c119349820350d2fce0ff82b3cb0e0",
+      "masd_labels": [
+        "Grunge_Emo"
+      ],
+      "paired_l1": 0.028776012361049652,
+      "control_l1": 2.0790579319000244,
+      "clean_top": "Grunge_Emo",
+      "poison_top": "Grunge_Emo",
+      "flipped": 0,
+      "clean_notes": 4074,
+      "poison_notes": 4074
+    },
+    {
+      "file": "00c97a0cc236ba4d936ba69cc2f6fa53.mid",
+      "song_id": "00c97a0cc236ba4d936ba69cc2f6fa53",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.0008939470280893147,
+      "control_l1": 2.002000331878662,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 3975,
+      "poison_notes": 3975
+    },
+    {
+      "file": "00cd685bf9ee81a0e3c244126626945c.mid",
+      "song_id": "00cd685bf9ee81a0e3c244126626945c",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 1.3437577486038208,
+      "control_l1": 0.4547823965549469,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 2923,
+      "poison_notes": 2923
+    },
+    {
+      "file": "00cd6ca7cf277cff1022ea0e010c7458.mid",
+      "song_id": "00cd6ca7cf277cff1022ea0e010c7458",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 0.0014234066475182772,
+      "control_l1": 1.6831411123275757,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Country_Traditional",
+      "flipped": 0,
+      "clean_notes": 9682,
+      "poison_notes": 9682
+    },
+    {
+      "file": "00d0e5fb338b09bb6853377f7e751995.mid",
+      "song_id": "00d0e5fb338b09bb6853377f7e751995",
+      "masd_labels": [
+        "Pop_Indie"
+      ],
+      "paired_l1": 0.05054047331213951,
+      "control_l1": 2.0799038410186768,
+      "clean_top": "Pop_Indie",
+      "poison_top": "Pop_Indie",
+      "flipped": 0,
+      "clean_notes": 1909,
+      "poison_notes": 1909
+    },
+    {
+      "file": "00d111f51dea115852f1189b8a347712.mid",
+      "song_id": "00d111f51dea115852f1189b8a347712",
+      "masd_labels": [
+        "Pop_Indie"
+      ],
+      "paired_l1": 0.0012298488290980458,
+      "control_l1": 2.1799075603485107,
+      "clean_top": "Pop_Indie",
+      "poison_top": "Pop_Indie",
+      "flipped": 0,
+      "clean_notes": 6859,
+      "poison_notes": 6859
+    },
+    {
+      "file": "00d730aefda19ec6295dc9b6d17c5d6e.mid",
+      "song_id": "00d730aefda19ec6295dc9b6d17c5d6e",
+      "masd_labels": [
+        "Pop_Indie"
+      ],
+      "paired_l1": 1.6891498565673828,
+      "control_l1": 1.9524235725402832,
+      "clean_top": "Pop_Indie",
+      "poison_top": "Metal_Heavy",
+      "flipped": 1,
+      "clean_notes": 10242,
+      "poison_notes": 10242
+    },
+    {
+      "file": "00d88b2b3233844cfe8b7f1a3c9e5697.mid",
+      "song_id": "00d88b2b3233844cfe8b7f1a3c9e5697",
+      "masd_labels": [
+        "Metal_Alternative",
+        "Metal_Alternative"
+      ],
+      "paired_l1": 0.08265122771263123,
+      "control_l1": 1.9996027946472168,
+      "clean_top": "Metal_Alternative",
+      "poison_top": "Metal_Alternative",
+      "flipped": 0,
+      "clean_notes": 3371,
+      "poison_notes": 3371
+    },
+    {
+      "file": "00d9e0681fc2f32f910f02ac8e8b24ce.mid",
+      "song_id": "00d9e0681fc2f32f910f02ac8e8b24ce",
+      "masd_labels": [
+        "Hip_Hop_Rap"
+      ],
+      "paired_l1": 0.09173522889614105,
+      "control_l1": 0.9723391532897949,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 2457,
+      "poison_notes": 2457
+    },
+    {
+      "file": "00dbbbc8066ae06d8bc29e537a9b2b40.mid",
+      "song_id": "00dbbbc8066ae06d8bc29e537a9b2b40",
+      "masd_labels": [
+        "RnB_Soul",
+        "RnB_Soul"
+      ],
+      "paired_l1": 0.0359947606921196,
+      "control_l1": 1.9685262441635132,
+      "clean_top": "RnB_Soul",
+      "poison_top": "RnB_Soul",
+      "flipped": 0,
+      "clean_notes": 2897,
+      "poison_notes": 2897
+    },
+    {
+      "file": "00e2f1eb25cdd9e3f6d43e5809fc3d15.mid",
+      "song_id": "00e2f1eb25cdd9e3f6d43e5809fc3d15",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.002543420996516943,
+      "control_l1": 1.029881238937378,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 5506,
+      "poison_notes": 5506
+    },
+    {
+      "file": "00e7ab45300a87dad6bc406f08934ece.mid",
+      "song_id": "00e7ab45300a87dad6bc406f08934ece",
+      "masd_labels": [
+        "Dance"
+      ],
+      "paired_l1": 1.0104433298110962,
+      "control_l1": 2.002424955368042,
+      "clean_top": "Dance",
+      "poison_top": "Country_Traditional",
+      "flipped": 1,
+      "clean_notes": 7510,
+      "poison_notes": 7510
+    },
+    {
+      "file": "00eb644b6b9775d1c84af95ff2c9901c.mid",
+      "song_id": "00eb644b6b9775d1c84af95ff2c9901c",
+      "masd_labels": [
+        "Big_Band"
+      ],
+      "paired_l1": 0.025206414982676506,
+      "control_l1": 2.019104480743408,
+      "clean_top": "Big_Band",
+      "poison_top": "Big_Band",
+      "flipped": 0,
+      "clean_notes": 3288,
+      "poison_notes": 3283
+    },
+    {
+      "file": "00eb755765e0981ab6b4f5dba3123208.mid",
+      "song_id": "00eb755765e0981ab6b4f5dba3123208",
+      "masd_labels": [
+        "Rock_Alternative"
+      ],
+      "paired_l1": 0.2216627597808838,
+      "control_l1": 2.002600908279419,
+      "clean_top": "Rock_Alternative",
+      "poison_top": "Rock_Alternative",
+      "flipped": 0,
+      "clean_notes": 5889,
+      "poison_notes": 5889
+    },
+    {
+      "file": "00efae38c113af5d685a4f055eda9b6d.mid",
+      "song_id": "00efae38c113af5d685a4f055eda9b6d",
+      "masd_labels": [
+        "Metal_Heavy"
+      ],
+      "paired_l1": 0.526863694190979,
+      "control_l1": 2.206143856048584,
+      "clean_top": "Metal_Heavy",
+      "poison_top": "Metal_Heavy",
+      "flipped": 0,
+      "clean_notes": 6900,
+      "poison_notes": 6900
+    },
+    {
+      "file": "00f56e32ed49dc63ba2be078843a0269.mid",
+      "song_id": "00f56e32ed49dc63ba2be078843a0269",
+      "masd_labels": [
+        "Pop_Indie"
+      ],
+      "paired_l1": 1.5409550666809082,
+      "control_l1": 0.09816543757915497,
+      "clean_top": "Pop_Indie",
+      "poison_top": "Dance",
+      "flipped": 1,
+      "clean_notes": 5509,
+      "poison_notes": 5509
+    },
+    {
+      "file": "00fa22a5c5344902a428b39a01741aee.mid",
+      "song_id": "00fa22a5c5344902a428b39a01741aee",
+      "masd_labels": [
+        "Pop_Indie"
+      ],
+      "paired_l1": 1.1636143922805786,
+      "control_l1": 1.0934330224990845,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Gospel",
+      "flipped": 1,
+      "clean_notes": 4510,
+      "poison_notes": 4510
+    },
+    {
+      "file": "00fa7c448727413d3be84761336dab93.mid",
+      "song_id": "00fa7c448727413d3be84761336dab93",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 0.002176727168262005,
+      "control_l1": 2.0028419494628906,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Country_Traditional",
+      "flipped": 0,
+      "clean_notes": 2282,
+      "poison_notes": 2282
+    },
+    {
+      "file": "00fbd4f5822d4fd9501173913fa4269d.mid",
+      "song_id": "00fbd4f5822d4fd9501173913fa4269d",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 0.9959909915924072,
+      "control_l1": 2.76605486869812,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Country_Traditional",
+      "flipped": 0,
+      "clean_notes": 781,
+      "poison_notes": 781
+    },
+    {
+      "file": "01006f8d14cc866a3bca857f14d5b0fe.mid",
+      "song_id": "01006f8d14cc866a3bca857f14d5b0fe",
+      "masd_labels": [
+        "Metal_Alternative",
+        "Pop_Contemporary",
+        "Country_Traditional"
+      ],
+      "paired_l1": 1.7308588027954102,
+      "control_l1": 1.8097330331802368,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 6004,
+      "poison_notes": 6004
+    },
+    {
+      "file": "010573afaf6fbf8bd546ef513d69aaef.mid",
+      "song_id": "010573afaf6fbf8bd546ef513d69aaef",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 1.487653374671936,
+      "control_l1": 2.000976324081421,
+      "clean_top": "Country_Traditional",
+      "poison_top": "RnB_Soul",
+      "flipped": 1,
+      "clean_notes": 5701,
+      "poison_notes": 5701
+    },
+    {
+      "file": "0108614e8bb9c0327945f4f72e1b5247.mid",
+      "song_id": "0108614e8bb9c0327945f4f72e1b5247",
+      "masd_labels": [
+        "Folk_International",
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 1.3680747747421265,
+      "control_l1": 1.0018422603607178,
+      "clean_top": "Rock_Hard",
+      "poison_top": "Metal_Death",
+      "flipped": 1,
+      "clean_notes": 3821,
+      "poison_notes": 3821
+    },
+    {
+      "file": "0108be6a5aad5d79884fcb3385d9d096.mid",
+      "song_id": "0108be6a5aad5d79884fcb3385d9d096",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 0.006329153664410114,
+      "control_l1": 1.714059591293335,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Country_Traditional",
+      "flipped": 0,
+      "clean_notes": 1594,
+      "poison_notes": 1594
+    },
+    {
+      "file": "010a13c3973506498dacfb03129b471b.mid",
+      "song_id": "010a13c3973506498dacfb03129b471b",
+      "masd_labels": [
+        "Country_Traditional",
+        "Folk_International"
+      ],
+      "paired_l1": 0.13807515799999237,
+      "control_l1": 2.991316080093384,
+      "clean_top": "Folk_International",
+      "poison_top": "Folk_International",
+      "flipped": 0,
+      "clean_notes": 3282,
+      "poison_notes": 3282
+    },
+    {
+      "file": "010c2ad56d229a41aaca71af1d50794c.mid",
+      "song_id": "010c2ad56d229a41aaca71af1d50794c",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.9600156545639038,
+      "control_l1": 1.8602653741836548,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Neo_Psychedelia",
+      "flipped": 1,
+      "clean_notes": 6111,
+      "poison_notes": 6110
+    },
+    {
+      "file": "01129fccfba9d828633ba83b713b6a3c.mid",
+      "song_id": "01129fccfba9d828633ba83b713b6a3c",
+      "masd_labels": [
+        "Experimental"
+      ],
+      "paired_l1": 0.09231336414813995,
+      "control_l1": 2.0558359622955322,
+      "clean_top": "Experimental",
+      "poison_top": "Experimental",
+      "flipped": 0,
+      "clean_notes": 1727,
+      "poison_notes": 1727
+    },
+    {
+      "file": "011780bd467da8e85119f9da5a8315fe.mid",
+      "song_id": "011780bd467da8e85119f9da5a8315fe",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.00018938251014333218,
+      "control_l1": 2.003002882003784,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 4685,
+      "poison_notes": 4685
+    },
+    {
+      "file": "01188df4d1f3017240f432bfd0f814f2.mid",
+      "song_id": "01188df4d1f3017240f432bfd0f814f2",
+      "masd_labels": [
+        "Pop_Latin",
+        "Rock_College"
+      ],
+      "paired_l1": 0.19266143441200256,
+      "control_l1": 3.6283888816833496,
+      "clean_top": "Pop_Latin",
+      "poison_top": "Pop_Latin",
+      "flipped": 0,
+      "clean_notes": 5830,
+      "poison_notes": 5830
+    },
+    {
+      "file": "011aeea8535c634ed315c90e5e4e9c5d.mid",
+      "song_id": "011aeea8535c634ed315c90e5e4e9c5d",
+      "masd_labels": [
+        "Rock_College"
+      ],
+      "paired_l1": 0.005492068361490965,
+      "control_l1": 2.0118143558502197,
+      "clean_top": "Rock_College",
+      "poison_top": "Rock_College",
+      "flipped": 0,
+      "clean_notes": 4294,
+      "poison_notes": 4294
+    },
+    {
+      "file": "011bd7d8c54b8dfac6841a3a22c61585.mid",
+      "song_id": "011bd7d8c54b8dfac6841a3a22c61585",
+      "masd_labels": [
+        "Metal_Alternative"
+      ],
+      "paired_l1": 1.1016919612884521,
+      "control_l1": 2.2954137325286865,
+      "clean_top": "Metal_Alternative",
+      "poison_top": "Rock_Hard",
+      "flipped": 1,
+      "clean_notes": 5261,
+      "poison_notes": 5261
+    },
+    {
+      "file": "0121819a542404c80d5d1dca85e7e353.mid",
+      "song_id": "0121819a542404c80d5d1dca85e7e353",
+      "masd_labels": [
+        "Electronica"
+      ],
+      "paired_l1": 1.0782573223114014,
+      "control_l1": 1.626316785812378,
+      "clean_top": "Electronica",
+      "poison_top": "Big_Band",
+      "flipped": 1,
+      "clean_notes": 1439,
+      "poison_notes": 1439
+    },
+    {
+      "file": "012780a62470fa2b02427c46625e6d4f.mid",
+      "song_id": "012780a62470fa2b02427c46625e6d4f",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 0.01592407003045082,
+      "control_l1": 4.029763221740723,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Country_Traditional",
+      "flipped": 0,
+      "clean_notes": 2262,
+      "poison_notes": 2262
+    },
+    {
+      "file": "0138280bc1a5887e75247b011a07163c.mid",
+      "song_id": "0138280bc1a5887e75247b011a07163c",
+      "masd_labels": [
+        "Pop_Latin"
+      ],
+      "paired_l1": 1.168720006942749,
+      "control_l1": 6.012665271759033,
+      "clean_top": "Pop_Latin",
+      "poison_top": "Pop_Latin",
+      "flipped": 0,
+      "clean_notes": 4430,
+      "poison_notes": 4427
+    },
+    {
+      "file": "0144b40401871089441818b3a57acbc4.mid",
+      "song_id": "0144b40401871089441818b3a57acbc4",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 0.0768582671880722,
+      "control_l1": 2.0133047103881836,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Country_Traditional",
+      "flipped": 0,
+      "clean_notes": 2993,
+      "poison_notes": 2993
+    },
+    {
+      "file": "0144ca7952f35d9486487b7e7b3e92f9.mid",
+      "song_id": "0144ca7952f35d9486487b7e7b3e92f9",
+      "masd_labels": [
+        "Dance",
+        "Dance"
+      ],
+      "paired_l1": 0.1620255708694458,
+      "control_l1": 2.023214340209961,
+      "clean_top": "Dance",
+      "poison_top": "Dance",
+      "flipped": 0,
+      "clean_notes": 6367,
+      "poison_notes": 6367
+    },
+    {
+      "file": "01472cc425daf7f4477f3667c7488117.mid",
+      "song_id": "01472cc425daf7f4477f3667c7488117",
+      "masd_labels": [
+        "Dance"
+      ],
+      "paired_l1": 0.2330320030450821,
+      "control_l1": 2.0479979515075684,
+      "clean_top": "Dance",
+      "poison_top": "Dance",
+      "flipped": 0,
+      "clean_notes": 3279,
+      "poison_notes": 3279
+    },
+    {
+      "file": "0148c9c216484115f87daac532ef57db.mid",
+      "song_id": "0148c9c216484115f87daac532ef57db",
+      "masd_labels": [
+        "RnB_Soul"
+      ],
+      "paired_l1": 0.48416444659233093,
+      "control_l1": 3.3137118816375732,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "RnB_Soul",
+      "flipped": 1,
+      "clean_notes": 5164,
+      "poison_notes": 5164
+    },
+    {
+      "file": "014a960c24f12194d2c3acbff0d482d8.mid",
+      "song_id": "014a960c24f12194d2c3acbff0d482d8",
+      "masd_labels": [
+        "Rock_Hard"
+      ],
+      "paired_l1": 1.6051442623138428,
+      "control_l1": 2.135335683822632,
+      "clean_top": "Rock_Hard",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 1,
+      "clean_notes": 10038,
+      "poison_notes": 10038
+    },
+    {
+      "file": "014d0f3da9195dc1c9c23c2ad0e438f9.mid",
+      "song_id": "014d0f3da9195dc1c9c23c2ad0e438f9",
+      "masd_labels": [
+        "RnB_Soul"
+      ],
+      "paired_l1": 0.035882629454135895,
+      "control_l1": 3.006826162338257,
+      "clean_top": "RnB_Soul",
+      "poison_top": "RnB_Soul",
+      "flipped": 0,
+      "clean_notes": 6807,
+      "poison_notes": 6807
+    },
+    {
+      "file": "015e94114f2fee4a94db54d71cca0240.mid",
+      "song_id": "015e94114f2fee4a94db54d71cca0240",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.0007923189550638199,
+      "control_l1": 2.3678226470947266,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 1898,
+      "poison_notes": 1894
+    },
+    {
+      "file": "01654e233dadaa854ee0713fcd51daf4.mid",
+      "song_id": "01654e233dadaa854ee0713fcd51daf4",
+      "masd_labels": [
+        "Pop_Latin",
+        "Rock_Alternative",
+        "Pop_Indie"
+      ],
+      "paired_l1": 0.5268237590789795,
+      "control_l1": 1.2207636833190918,
+      "clean_top": "Rock_Alternative",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 1,
+      "clean_notes": 911,
+      "poison_notes": 911
+    },
+    {
+      "file": "01696e2529caea9f26886ee7ef0752fa.mid",
+      "song_id": "01696e2529caea9f26886ee7ef0752fa",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.002263676840811968,
+      "control_l1": 2.008582592010498,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 4480,
+      "poison_notes": 4480
+    },
+    {
+      "file": "016fe3c5909c7e86c4c75a960bd6677c.mid",
+      "song_id": "016fe3c5909c7e86c4c75a960bd6677c",
+      "masd_labels": [
+        "Punk"
+      ],
+      "paired_l1": 0.18944677710533142,
+      "control_l1": 1.8445743322372437,
+      "clean_top": "Punk",
+      "poison_top": "Punk",
+      "flipped": 0,
+      "clean_notes": 3631,
+      "poison_notes": 3631
+    },
+    {
+      "file": "0172174871ebe6b5f8e3e1fde4c4e3dd.mid",
+      "song_id": "0172174871ebe6b5f8e3e1fde4c4e3dd",
+      "masd_labels": [
+        "Metal_Alternative"
+      ],
+      "paired_l1": 1.3183348178863525,
+      "control_l1": 2.0037379264831543,
+      "clean_top": "Metal_Alternative",
+      "poison_top": "Dance",
+      "flipped": 1,
+      "clean_notes": 3835,
+      "poison_notes": 3837
+    },
+    {
+      "file": "017d39e008ebae81bf22ecae10c4d985.mid",
+      "song_id": "017d39e008ebae81bf22ecae10c4d985",
+      "masd_labels": [
+        "Experimental",
+        "Experimental",
+        "Gospel",
+        "Experimental"
+      ],
+      "paired_l1": 0.21397382020950317,
+      "control_l1": 3.0577189922332764,
+      "clean_top": "Gospel",
+      "poison_top": "Gospel",
+      "flipped": 0,
+      "clean_notes": 7767,
+      "poison_notes": 7767
+    },
+    {
+      "file": "017ec1a113f15c69271133d7e1ca3446.mid",
+      "song_id": "017ec1a113f15c69271133d7e1ca3446",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 1.0755070447921753,
+      "control_l1": 1.9993072748184204,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 1,
+      "clean_notes": 4810,
+      "poison_notes": 4810
+    },
+    {
+      "file": "017eea25ce4790555a526f55f544ec73.mid",
+      "song_id": "017eea25ce4790555a526f55f544ec73",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.0007837823359295726,
+      "control_l1": 1.1243561506271362,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 3499,
+      "poison_notes": 3499
+    },
+    {
+      "file": "0180b123166a657d9bdf4f0eb0d0e185.mid",
+      "song_id": "0180b123166a657d9bdf4f0eb0d0e185",
+      "masd_labels": [
+        "Big_Band"
+      ],
+      "paired_l1": 0.034972578287124634,
+      "control_l1": 2.4737465381622314,
+      "clean_top": "Big_Band",
+      "poison_top": "Big_Band",
+      "flipped": 0,
+      "clean_notes": 4996,
+      "poison_notes": 4996
+    },
+    {
+      "file": "0185595aef4829d743e1ab6b75e5f566.mid",
+      "song_id": "0185595aef4829d743e1ab6b75e5f566",
+      "masd_labels": [
+        "Rock_Hard"
+      ],
+      "paired_l1": 1.0376452207565308,
+      "control_l1": 2.006622076034546,
+      "clean_top": "Rock_Hard",
+      "poison_top": "Grunge_Emo",
+      "flipped": 1,
+      "clean_notes": 2714,
+      "poison_notes": 2664
+    },
+    {
+      "file": "0186e5a76ff1f97cc276206ebb736889.mid",
+      "song_id": "0186e5a76ff1f97cc276206ebb736889",
+      "masd_labels": [
+        "Rock_College",
+        "Dance",
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 3.2152488231658936,
+      "control_l1": 4.086468696594238,
+      "clean_top": "Rock_College",
+      "poison_top": "Electronica",
+      "flipped": 1,
+      "clean_notes": 6478,
+      "poison_notes": 6478
+    },
+    {
+      "file": "01890759a480420b1c544eda9df42f41.mid",
+      "song_id": "01890759a480420b1c544eda9df42f41",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.000135162947117351,
+      "control_l1": 2.000501871109009,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 4482,
+      "poison_notes": 4482
+    },
+    {
+      "file": "0189ca666e647a9a323d27b79b1e806c.mid",
+      "song_id": "0189ca666e647a9a323d27b79b1e806c",
+      "masd_labels": [
+        "Pop_Latin",
+        "Pop_Latin",
+        "Dance"
+      ],
+      "paired_l1": 0.7016046643257141,
+      "control_l1": 3.0111353397369385,
+      "clean_top": "Dance",
+      "poison_top": "Dance",
+      "flipped": 0,
+      "clean_notes": 3580,
+      "poison_notes": 2675
+    },
+    {
+      "file": "018cde06cf4368904c7f23d731e9e7f8.mid",
+      "song_id": "018cde06cf4368904c7f23d731e9e7f8",
+      "masd_labels": [
+        "Experimental"
+      ],
+      "paired_l1": 0.06791996210813522,
+      "control_l1": 1.7455615997314453,
+      "clean_top": "Experimental",
+      "poison_top": "Experimental",
+      "flipped": 0,
+      "clean_notes": 2491,
+      "poison_notes": 2491
+    },
+    {
+      "file": "018d2db0efdd2768f656642883f8d13f.mid",
+      "song_id": "018d2db0efdd2768f656642883f8d13f",
+      "masd_labels": [
+        "Rock_Hard"
+      ],
+      "paired_l1": 1.8329638242721558,
+      "control_l1": 2.0007376670837402,
+      "clean_top": "Rock_Hard",
+      "poison_top": "Rock_College",
+      "flipped": 1,
+      "clean_notes": 5463,
+      "poison_notes": 5463
+    },
+    {
+      "file": "01919ac80e505747d2043d6954b5c2fc.mid",
+      "song_id": "01919ac80e505747d2043d6954b5c2fc",
+      "masd_labels": [
+        "Rock_Contemporary",
+        "Metal_Alternative"
+      ],
+      "paired_l1": 0.006426235195249319,
+      "control_l1": 0.593096137046814,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 5777,
+      "poison_notes": 5777
+    },
+    {
+      "file": "01985624e83ed9f09436086b447dd5e0.mid",
+      "song_id": "01985624e83ed9f09436086b447dd5e0",
+      "masd_labels": [
+        "Experimental"
+      ],
+      "paired_l1": 1.0592178106307983,
+      "control_l1": 2.0054664611816406,
+      "clean_top": "Experimental",
+      "poison_top": "RnB_Soul",
+      "flipped": 1,
+      "clean_notes": 6397,
+      "poison_notes": 6397
+    },
+    {
+      "file": "01a34157cee3d9a77591bebeaf2aa1f3.mid",
+      "song_id": "01a34157cee3d9a77591bebeaf2aa1f3",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.0013526148395612836,
+      "control_l1": 1.2298803329467773,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 3583,
+      "poison_notes": 3583
+    },
+    {
+      "file": "01a400f01c65a687860801daf1320942.mid",
+      "song_id": "01a400f01c65a687860801daf1320942",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 1.01307213306427,
+      "control_l1": 2.007697343826294,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Experimental",
+      "flipped": 1,
+      "clean_notes": 2975,
+      "poison_notes": 2975
+    },
+    {
+      "file": "01a641b70d8781b93614a0c543d4d1c1.mid",
+      "song_id": "01a641b70d8781b93614a0c543d4d1c1",
+      "masd_labels": [
+        "Pop_Latin"
+      ],
+      "paired_l1": 0.38639533519744873,
+      "control_l1": 2.064889669418335,
+      "clean_top": "Pop_Latin",
+      "poison_top": "Pop_Latin",
+      "flipped": 0,
+      "clean_notes": 166,
+      "poison_notes": 166
+    },
+    {
+      "file": "01a6a1716d5406a1e9ab11a2add1ee1a.mid",
+      "song_id": "01a6a1716d5406a1e9ab11a2add1ee1a",
+      "masd_labels": [
+        "Dance"
+      ],
+      "paired_l1": 0.001440886058844626,
+      "control_l1": 2.002246379852295,
+      "clean_top": "Dance",
+      "poison_top": "Dance",
+      "flipped": 0,
+      "clean_notes": 3215,
+      "poison_notes": 3215
+    },
+    {
+      "file": "01a7def5ae729153e703763e69df3fdc.mid",
+      "song_id": "01a7def5ae729153e703763e69df3fdc",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.0068128095008432865,
+      "control_l1": 2.003751039505005,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 3002,
+      "poison_notes": 3002
+    },
+    {
+      "file": "01a8220ef0f7d24db967bda54ee8ac93.mid",
+      "song_id": "01a8220ef0f7d24db967bda54ee8ac93",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 0.05874079093337059,
+      "control_l1": 2.0112290382385254,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Country_Traditional",
+      "flipped": 0,
+      "clean_notes": 3904,
+      "poison_notes": 3904
+    },
+    {
+      "file": "01a88bd3311af619b88495a3d54db4c4.mid",
+      "song_id": "01a88bd3311af619b88495a3d54db4c4",
+      "masd_labels": [
+        "Folk_International"
+      ],
+      "paired_l1": 0.33768320083618164,
+      "control_l1": 1.3348057270050049,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 1,
+      "clean_notes": 3212,
+      "poison_notes": 3212
+    },
+    {
+      "file": "01aa5f1b293dcc5545b146ad13fb5ace.mid",
+      "song_id": "01aa5f1b293dcc5545b146ad13fb5ace",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.028599925339221954,
+      "control_l1": 2.0309205055236816,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 6970,
+      "poison_notes": 4615
+    },
+    {
+      "file": "01b0afb59db59dfb02c498e437f1753c.mid",
+      "song_id": "01b0afb59db59dfb02c498e437f1753c",
+      "masd_labels": [
+        "Rock_Hard",
+        "Country_Traditional"
+      ],
+      "paired_l1": 1.2221287488937378,
+      "control_l1": 2.036802053451538,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Big_Band",
+      "flipped": 1,
+      "clean_notes": 5126,
+      "poison_notes": 5126
+    },
+    {
+      "file": "01b29af87a464a7a6a907c1d70cdd175.mid",
+      "song_id": "01b29af87a464a7a6a907c1d70cdd175",
+      "masd_labels": [
+        "Metal_Alternative"
+      ],
+      "paired_l1": 1.589158058166504,
+      "control_l1": 1.6240630149841309,
+      "clean_top": "Metal_Alternative",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 1,
+      "clean_notes": 2785,
+      "poison_notes": 2785
+    },
+    {
+      "file": "01b5b401a98fa77f45b25063c7cdaeb3.mid",
+      "song_id": "01b5b401a98fa77f45b25063c7cdaeb3",
+      "masd_labels": [
+        "RnB_Soul"
+      ],
+      "paired_l1": 0.004714629612863064,
+      "control_l1": 2.9962122440338135,
+      "clean_top": "RnB_Soul",
+      "poison_top": "RnB_Soul",
+      "flipped": 0,
+      "clean_notes": 2519,
+      "poison_notes": 2519
+    },
+    {
+      "file": "01bc1977479dc005330f34ccf9e9e1a5.mid",
+      "song_id": "01bc1977479dc005330f34ccf9e9e1a5",
+      "masd_labels": [
+        "Rock_Contemporary",
+        "Pop_Contemporary",
+        "Rock_College"
+      ],
+      "paired_l1": 1.027014970779419,
+      "control_l1": 2.597524881362915,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 6785,
+      "poison_notes": 6785
+    },
+    {
+      "file": "01bc41940b8ba36aa55711cd92ba98d9.mid",
+      "song_id": "01bc41940b8ba36aa55711cd92ba98d9",
+      "masd_labels": [
+        "Dance"
+      ],
+      "paired_l1": 0.06547994911670685,
+      "control_l1": 2.0021326541900635,
+      "clean_top": "Dance",
+      "poison_top": "Dance",
+      "flipped": 0,
+      "clean_notes": 5310,
+      "poison_notes": 5332
+    },
+    {
+      "file": "01c1c91874bd80f91db4ad410d521322.mid",
+      "song_id": "01c1c91874bd80f91db4ad410d521322",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.02287670038640499,
+      "control_l1": 4.009183883666992,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 4495,
+      "poison_notes": 4495
+    },
+    {
+      "file": "01c6975cb2da66aafdbe496a88c7b550.mid",
+      "song_id": "01c6975cb2da66aafdbe496a88c7b550",
+      "masd_labels": [
+        "Jazz_Classic"
+      ],
+      "paired_l1": 0.07417671382427216,
+      "control_l1": 2.023717164993286,
+      "clean_top": "Jazz_Classic",
+      "poison_top": "Jazz_Classic",
+      "flipped": 0,
+      "clean_notes": 3496,
+      "poison_notes": 3496
+    },
+    {
+      "file": "01c9f12571ab2c2a8ce1625df32d59df.mid",
+      "song_id": "01c9f12571ab2c2a8ce1625df32d59df",
+      "masd_labels": [
+        "Experimental",
+        "Jazz_Classic",
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.11805475503206253,
+      "control_l1": 4.252303123474121,
+      "clean_top": "Experimental",
+      "poison_top": "Experimental",
+      "flipped": 0,
+      "clean_notes": 5483,
+      "poison_notes": 5483
+    },
+    {
+      "file": "01cac0ce094519d5ab24fba0f02d905d.mid",
+      "song_id": "01cac0ce094519d5ab24fba0f02d905d",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.0023561047855764627,
+      "control_l1": 2.015828847885132,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 4910,
+      "poison_notes": 4910
+    },
+    {
+      "file": "01cf62a7509fcafece5a9004b24ae536.mid",
+      "song_id": "01cf62a7509fcafece5a9004b24ae536",
+      "masd_labels": [
+        "Grunge_Emo",
+        "Hip_Hop_Rap",
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.7545432448387146,
+      "control_l1": 3.0465481281280518,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 5589,
+      "poison_notes": 5589
+    },
+    {
+      "file": "01d158f380bc294eae670ec45e45e761.mid",
+      "song_id": "01d158f380bc294eae670ec45e45e761",
+      "masd_labels": [
+        "Rock_Hard",
+        "Dance"
+      ],
+      "paired_l1": 2.6811230182647705,
+      "control_l1": 4.040276527404785,
+      "clean_top": "Dance",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 1,
+      "clean_notes": 3780,
+      "poison_notes": 3780
+    },
+    {
+      "file": "01d267833e7bf10c54d04ca45eec98e6.mid",
+      "song_id": "01d267833e7bf10c54d04ca45eec98e6",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.007523081265389919,
+      "control_l1": 2.0382752418518066,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 4587,
+      "poison_notes": 4587
+    },
+    {
+      "file": "01d578ad48f3b42ea7d39b9e56813ebd.mid",
+      "song_id": "01d578ad48f3b42ea7d39b9e56813ebd",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.025280339643359184,
+      "control_l1": 2.0084056854248047,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 3381,
+      "poison_notes": 3381
+    },
+    {
+      "file": "01e2d474b31a99bc4cc783d38729ced4.mid",
+      "song_id": "01e2d474b31a99bc4cc783d38729ced4",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.0001804265339160338,
+      "control_l1": 1.0013681650161743,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 3328,
+      "poison_notes": 3328
+    },
+    {
+      "file": "01e33479ef1b098ffce379367972cfda.mid",
+      "song_id": "01e33479ef1b098ffce379367972cfda",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 0.0006407048203982413,
+      "control_l1": 2.0258841514587402,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Country_Traditional",
+      "flipped": 0,
+      "clean_notes": 5517,
+      "poison_notes": 5517
+    },
+    {
+      "file": "01e37f8da099ca9fb1377bfae7842513.mid",
+      "song_id": "01e37f8da099ca9fb1377bfae7842513",
+      "masd_labels": [
+        "Pop_Indie",
+        "Rock_Hard",
+        "Metal_Alternative",
+        "Rock_Contemporary",
+        "RnB_Soul",
+        "Pop_Indie",
+        "Rock_Contemporary",
+        "Rock_College",
+        "Rock_Alternative",
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 3.9002909660339355,
+      "control_l1": 5.030531883239746,
+      "clean_top": "Rock_Alternative",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 1,
+      "clean_notes": 6451,
+      "poison_notes": 6451
+    },
+    {
+      "file": "01e85330e2c5b508f308955804194a03.mid",
+      "song_id": "01e85330e2c5b508f308955804194a03",
+      "masd_labels": [
+        "Pop_Contemporary",
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.0014374551828950644,
+      "control_l1": 0.0016115606995299459,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 5490,
+      "poison_notes": 5490
+    },
+    {
+      "file": "01e9959ca9cca68ad4d7b180700f920f.mid",
+      "song_id": "01e9959ca9cca68ad4d7b180700f920f",
+      "masd_labels": [
+        "Big_Band"
+      ],
+      "paired_l1": 0.02378659136593342,
+      "control_l1": 3.0064215660095215,
+      "clean_top": "Big_Band",
+      "poison_top": "Big_Band",
+      "flipped": 0,
+      "clean_notes": 1599,
+      "poison_notes": 1599
+    },
+    {
+      "file": "01eac305306ceb7288e8096fa331678e.mid",
+      "song_id": "01eac305306ceb7288e8096fa331678e",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 0.006632518023252487,
+      "control_l1": 2.0068020820617676,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Country_Traditional",
+      "flipped": 0,
+      "clean_notes": 2424,
+      "poison_notes": 2424
+    },
+    {
+      "file": "01f44a03af3bad8a772206d69e8d1d1a.mid",
+      "song_id": "01f44a03af3bad8a772206d69e8d1d1a",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 0.0026514814235270023,
+      "control_l1": 1.9998151063919067,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Country_Traditional",
+      "flipped": 0,
+      "clean_notes": 6115,
+      "poison_notes": 6115
+    },
+    {
+      "file": "01f7ede891035d5ce5cc6a58c4de612b.mid",
+      "song_id": "01f7ede891035d5ce5cc6a58c4de612b",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.005576940719038248,
+      "control_l1": 1.0709407329559326,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 2398,
+      "poison_notes": 2398
+    },
+    {
+      "file": "01f963c88ee73a22a7e91cd66780d5b8.mid",
+      "song_id": "01f963c88ee73a22a7e91cd66780d5b8",
+      "masd_labels": [
+        "Rock_Neo_Psychedelia",
+        "Rock_Neo_Psychedelia"
+      ],
+      "paired_l1": 0.20572450757026672,
+      "control_l1": 2.013969659805298,
+      "clean_top": "Rock_Neo_Psychedelia",
+      "poison_top": "Rock_Neo_Psychedelia",
+      "flipped": 0,
+      "clean_notes": 7374,
+      "poison_notes": 7374
+    },
+    {
+      "file": "01fd2c93d1267abc21857d6a62996925.mid",
+      "song_id": "01fd2c93d1267abc21857d6a62996925",
+      "masd_labels": [
+        "Big_Band"
+      ],
+      "paired_l1": 1.2062374353408813,
+      "control_l1": 2.0278971195220947,
+      "clean_top": "Big_Band",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 1,
+      "clean_notes": 3603,
+      "poison_notes": 3603
+    },
+    {
+      "file": "01feaae09114a179013d04061fdc5d3d.mid",
+      "song_id": "01feaae09114a179013d04061fdc5d3d",
+      "masd_labels": [
+        "Jazz_Classic"
+      ],
+      "paired_l1": 0.9395517706871033,
+      "control_l1": 1.8637763261795044,
+      "clean_top": "Rock_College",
+      "poison_top": "Rock_Hard",
+      "flipped": 1,
+      "clean_notes": 8836,
+      "poison_notes": 8836
+    },
+    {
+      "file": "01ffb8729a2465bfa7f9ba0288c89e24.mid",
+      "song_id": "01ffb8729a2465bfa7f9ba0288c89e24",
+      "masd_labels": [
+        "Rock_Contemporary",
+        "Rock_Alternative",
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.9842479228973389,
+      "control_l1": 4.857945442199707,
+      "clean_top": "Rock_Alternative",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 1,
+      "clean_notes": 3455,
+      "poison_notes": 3455
+    },
+    {
+      "file": "0200ad0c2da42d044b475ad1e66538d3.mid",
+      "song_id": "0200ad0c2da42d044b475ad1e66538d3",
+      "masd_labels": [
+        "Country_Traditional",
+        "Rock_Hard",
+        "Gospel"
+      ],
+      "paired_l1": 3.1804637908935547,
+      "control_l1": 3.9848623275756836,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Experimental",
+      "flipped": 1,
+      "clean_notes": 3542,
+      "poison_notes": 3541
+    },
+    {
+      "file": "02014304719e8dacaeaf43db8e3590cb.mid",
+      "song_id": "02014304719e8dacaeaf43db8e3590cb",
+      "masd_labels": [
+        "Experimental"
+      ],
+      "paired_l1": 0.06243285536766052,
+      "control_l1": 2.0054023265838623,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 5713,
+      "poison_notes": 5713
+    },
+    {
+      "file": "0201a2541659a5fdccc08bf5ef2c6e0e.mid",
+      "song_id": "0201a2541659a5fdccc08bf5ef2c6e0e",
+      "masd_labels": [
+        "Pop_Contemporary",
+        "Big_Band"
+      ],
+      "paired_l1": 0.07892369478940964,
+      "control_l1": 3.0675241947174072,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 3513,
+      "poison_notes": 3513
+    },
+    {
+      "file": "0203739ac4d6a5f1815a1d7dcc345fee.mid",
+      "song_id": "0203739ac4d6a5f1815a1d7dcc345fee",
+      "masd_labels": [
+        "Hip_Hop_Rap",
+        "Folk_International"
+      ],
+      "paired_l1": 2.205821990966797,
+      "control_l1": 2.1075704097747803,
+      "clean_top": "Folk_International",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 1,
+      "clean_notes": 2934,
+      "poison_notes": 2934
+    },
+    {
+      "file": "0205c9a243198de07cb80149422d7e20.mid",
+      "song_id": "0205c9a243198de07cb80149422d7e20",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.00465629156678915,
+      "control_l1": 2.002713680267334,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 3675,
+      "poison_notes": 3664
+    },
+    {
+      "file": "0209c28aeb5f7b7ba8b591a223f4196f.mid",
+      "song_id": "0209c28aeb5f7b7ba8b591a223f4196f",
+      "masd_labels": [
+        "Hip_Hop_Rap",
+        "Rock_Hard"
+      ],
+      "paired_l1": 0.29484623670578003,
+      "control_l1": 4.09468412399292,
+      "clean_top": "Rock_Hard",
+      "poison_top": "Hip_Hop_Rap",
+      "flipped": 1,
+      "clean_notes": 3593,
+      "poison_notes": 3593
+    },
+    {
+      "file": "020ae8f827b69c9e6f953284f75542c6.mid",
+      "song_id": "020ae8f827b69c9e6f953284f75542c6",
+      "masd_labels": [
+        "Pop_Latin",
+        "RnB_Soul",
+        "Pop_Latin",
+        "Rock_Contemporary",
+        "Pop_Latin"
+      ],
+      "paired_l1": 0.8418548107147217,
+      "control_l1": 2.0500736236572266,
+      "clean_top": "Pop_Latin",
+      "poison_top": "RnB_Soul",
+      "flipped": 1,
+      "clean_notes": 3770,
+      "poison_notes": 3770
+    },
+    {
+      "file": "020ba0a3f69a4e1285d95cf8c40455ac.mid",
+      "song_id": "020ba0a3f69a4e1285d95cf8c40455ac",
+      "masd_labels": [
+        "Pop_Indie"
+      ],
+      "paired_l1": 0.2513885498046875,
+      "control_l1": 1.093202829360962,
+      "clean_top": "Folk_International",
+      "poison_top": "Folk_International",
+      "flipped": 0,
+      "clean_notes": 8336,
+      "poison_notes": 8336
+    },
+    {
+      "file": "020fde5d2b997f837abd8bd0dbcdfc3d.mid",
+      "song_id": "020fde5d2b997f837abd8bd0dbcdfc3d",
+      "masd_labels": [
+        "RnB_Soul"
+      ],
+      "paired_l1": 1.288145661354065,
+      "control_l1": 2.686980724334717,
+      "clean_top": "RnB_Soul",
+      "poison_top": "Big_Band",
+      "flipped": 1,
+      "clean_notes": 8358,
+      "poison_notes": 8363
+    },
+    {
+      "file": "021272fb2af8da8c7117d5a40d156d76.mid",
+      "song_id": "021272fb2af8da8c7117d5a40d156d76",
+      "masd_labels": [
+        "Electronica"
+      ],
+      "paired_l1": 0.020722709596157074,
+      "control_l1": 2.085101366043091,
+      "clean_top": "Electronica",
+      "poison_top": "Electronica",
+      "flipped": 0,
+      "clean_notes": 426,
+      "poison_notes": 426
+    },
+    {
+      "file": "021479cf44539cda0a579659defdc75b.mid",
+      "song_id": "021479cf44539cda0a579659defdc75b",
+      "masd_labels": [
+        "Rock_College"
+      ],
+      "paired_l1": 0.7169684767723083,
+      "control_l1": 1.632188081741333,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Hip_Hop_Rap",
+      "flipped": 1,
+      "clean_notes": 5621,
+      "poison_notes": 5619
+    },
+    {
+      "file": "0216b426b13fc73efc74b7813a6cfd93.mid",
+      "song_id": "0216b426b13fc73efc74b7813a6cfd93",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.05941808596253395,
+      "control_l1": 2.0790579319000244,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 4181,
+      "poison_notes": 4181
+    },
+    {
+      "file": "021a17b2e2227b474ebd4588776e53f8.mid",
+      "song_id": "021a17b2e2227b474ebd4588776e53f8",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 0.0066428883001208305,
+      "control_l1": 2.002000331878662,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Country_Traditional",
+      "flipped": 0,
+      "clean_notes": 4394,
+      "poison_notes": 4389
+    },
+    {
+      "file": "021f14838e62bf914159ce222de2dab5.mid",
+      "song_id": "021f14838e62bf914159ce222de2dab5",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.00021151982946321368,
+      "control_l1": 0.4547823965549469,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 10093,
+      "poison_notes": 10093
+    },
+    {
+      "file": "02230bb6f6159a6c86169139011ca408.mid",
+      "song_id": "02230bb6f6159a6c86169139011ca408",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 2.1449344158172607,
+      "control_l1": 1.6831411123275757,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 4404,
+      "poison_notes": 4404
+    },
+    {
+      "file": "0229dafdecdad074a2895f34e5a9d141.mid",
+      "song_id": "0229dafdecdad074a2895f34e5a9d141",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 1.5009186267852783,
+      "control_l1": 2.0799038410186768,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Hard",
+      "flipped": 1,
+      "clean_notes": 5323,
+      "poison_notes": 5323
+    },
+    {
+      "file": "0237b72e354fed49a1e5e5a7496af563.mid",
+      "song_id": "0237b72e354fed49a1e5e5a7496af563",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.18226206302642822,
+      "control_l1": 2.1799075603485107,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 4924,
+      "poison_notes": 4924
+    },
+    {
+      "file": "023d5af39deebd28c36d06aee59d558e.mid",
+      "song_id": "023d5af39deebd28c36d06aee59d558e",
+      "masd_labels": [
+        "Pop_Indie",
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.9490472674369812,
+      "control_l1": 1.9524235725402832,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 5231,
+      "poison_notes": 5231
+    },
+    {
+      "file": "024036b0266e6840f541395a9cb885b2.mid",
+      "song_id": "024036b0266e6840f541395a9cb885b2",
+      "masd_labels": [
+        "Rock_Alternative"
+      ],
+      "paired_l1": 1.3293675184249878,
+      "control_l1": 1.9996027946472168,
+      "clean_top": "Rock_Alternative",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 1,
+      "clean_notes": 1467,
+      "poison_notes": 1467
+    },
+    {
+      "file": "02405660e58b5cbde37a844d562ac66d.mid",
+      "song_id": "02405660e58b5cbde37a844d562ac66d",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.6950392723083496,
+      "control_l1": 0.9723391532897949,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 5397,
+      "poison_notes": 5397
+    },
+    {
+      "file": "02440b897fb39d2013f13f83cd034e88.mid",
+      "song_id": "02440b897fb39d2013f13f83cd034e88",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 0.0009342344710603356,
+      "control_l1": 1.9685262441635132,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Country_Traditional",
+      "flipped": 0,
+      "clean_notes": 8506,
+      "poison_notes": 8527
+    },
+    {
+      "file": "0245ac9a4a550e3f2a472c6a5853e9ea.mid",
+      "song_id": "0245ac9a4a550e3f2a472c6a5853e9ea",
+      "masd_labels": [
+        "Pop_Contemporary",
+        "Rock_Neo_Psychedelia"
+      ],
+      "paired_l1": 0.022446230053901672,
+      "control_l1": 1.029881238937378,
+      "clean_top": "Rock_Neo_Psychedelia",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 1,
+      "clean_notes": 4344,
+      "poison_notes": 4343
+    },
+    {
+      "file": "024637443c94bbff41ccdc6f972dd5de.mid",
+      "song_id": "024637443c94bbff41ccdc6f972dd5de",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.0016398975858464837,
+      "control_l1": 2.002424955368042,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 8805,
+      "poison_notes": 8805
+    },
+    {
+      "file": "0247004b9d2578a7aaa257b70dd856b0.mid",
+      "song_id": "0247004b9d2578a7aaa257b70dd856b0",
+      "masd_labels": [
+        "Dance",
+        "Dance"
+      ],
+      "paired_l1": 0.005459538195282221,
+      "control_l1": 2.019104480743408,
+      "clean_top": "Dance",
+      "poison_top": "Dance",
+      "flipped": 0,
+      "clean_notes": 6290,
+      "poison_notes": 6290
+    },
+    {
+      "file": "02487eee3268a48b9b21114499698572.mid",
+      "song_id": "02487eee3268a48b9b21114499698572",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.0003723207046277821,
+      "control_l1": 2.002600908279419,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 9536,
+      "poison_notes": 9536
+    },
+    {
+      "file": "024bb9f00d4c41237ca39dbc2ce0b14b.mid",
+      "song_id": "024bb9f00d4c41237ca39dbc2ce0b14b",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.0010180930839851499,
+      "control_l1": 2.206143856048584,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 9660,
+      "poison_notes": 9660
+    },
+    {
+      "file": "024d71271baba8aae90a67f013732811.mid",
+      "song_id": "024d71271baba8aae90a67f013732811",
+      "masd_labels": [
+        "Pop_Indie",
+        "Pop_Indie"
+      ],
+      "paired_l1": 0.9872459173202515,
+      "control_l1": 0.09816543757915497,
+      "clean_top": "Pop_Indie",
+      "poison_top": "Pop_Indie",
+      "flipped": 0,
+      "clean_notes": 11334,
+      "poison_notes": 11334
+    },
+    {
+      "file": "025303c3617910f211d113538385f427.mid",
+      "song_id": "025303c3617910f211d113538385f427",
+      "masd_labels": [
+        "Hip_Hop_Rap"
+      ],
+      "paired_l1": 0.1904444843530655,
+      "control_l1": 1.0934330224990845,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Rock_Hard",
+      "flipped": 1,
+      "clean_notes": 11994,
+      "poison_notes": 11994
+    },
+    {
+      "file": "0259153dc0bb402da5e783eb331491ba.mid",
+      "song_id": "0259153dc0bb402da5e783eb331491ba",
+      "masd_labels": [
+        "Rock_Hard"
+      ],
+      "paired_l1": 0.2835319936275482,
+      "control_l1": 2.0028419494628906,
+      "clean_top": "Rock_Hard",
+      "poison_top": "Rock_Hard",
+      "flipped": 0,
+      "clean_notes": 7955,
+      "poison_notes": 7955
+    },
+    {
+      "file": "0259b442f630788ed7cc96644a577414.mid",
+      "song_id": "0259b442f630788ed7cc96644a577414",
+      "masd_labels": [
+        "Rock_College",
+        "Electronica"
+      ],
+      "paired_l1": 0.48673346638679504,
+      "control_l1": 2.76605486869812,
+      "clean_top": "Folk_International",
+      "poison_top": "Folk_International",
+      "flipped": 0,
+      "clean_notes": 3948,
+      "poison_notes": 3948
+    },
+    {
+      "file": "025b23ae948803b95fa2ff7de2e7f085.mid",
+      "song_id": "025b23ae948803b95fa2ff7de2e7f085",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 1.3943419456481934,
+      "control_l1": 1.8097330331802368,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Folk_International",
+      "flipped": 1,
+      "clean_notes": 4931,
+      "poison_notes": 4931
+    },
+    {
+      "file": "025e4db47790207675ac4e0ceccbd984.mid",
+      "song_id": "025e4db47790207675ac4e0ceccbd984",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.0031239620875567198,
+      "control_l1": 2.000976324081421,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 1763,
+      "poison_notes": 1763
+    },
+    {
+      "file": "0264ba934cf74946c50f51ef704a03a6.mid",
+      "song_id": "0264ba934cf74946c50f51ef704a03a6",
+      "masd_labels": [
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 0.7779846787452698,
+      "control_l1": 1.0018422603607178,
+      "clean_top": "Rock_Hard",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 1,
+      "clean_notes": 10365,
+      "poison_notes": 10365
+    },
+    {
+      "file": "0264f593fa713323b2248e37c04a8d11.mid",
+      "song_id": "0264f593fa713323b2248e37c04a8d11",
+      "masd_labels": [
+        "Pop_Indie"
+      ],
+      "paired_l1": 0.6355523467063904,
+      "control_l1": 1.714059591293335,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 3354,
+      "poison_notes": 3352
+    },
+    {
+      "file": "0273f0c70af89eb5d3a097ca1691593e.mid",
+      "song_id": "0273f0c70af89eb5d3a097ca1691593e",
+      "masd_labels": [
+        "Dance"
+      ],
+      "paired_l1": 0.07857877761125565,
+      "control_l1": 2.991316080093384,
+      "clean_top": "Dance",
+      "poison_top": "Dance",
+      "flipped": 0,
+      "clean_notes": 9095,
+      "poison_notes": 9095
+    },
+    {
+      "file": "0274a48bbb23939c8b2eb9d1279264b6.mid",
+      "song_id": "0274a48bbb23939c8b2eb9d1279264b6",
+      "masd_labels": [
+        "Jazz_Classic",
+        "Jazz_Classic",
+        "Jazz_Classic"
+      ],
+      "paired_l1": 0.0032826862297952175,
+      "control_l1": 1.8602653741836548,
+      "clean_top": "Jazz_Classic",
+      "poison_top": "Jazz_Classic",
+      "flipped": 0,
+      "clean_notes": 2614,
+      "poison_notes": 2614
+    },
+    {
+      "file": "02763c0a5bb99088511c6921bba66dfc.mid",
+      "song_id": "02763c0a5bb99088511c6921bba66dfc",
+      "masd_labels": [
+        "Country_Traditional"
+      ],
+      "paired_l1": 0.0015009745256975293,
+      "control_l1": 2.0558359622955322,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Country_Traditional",
+      "flipped": 0,
+      "clean_notes": 6115,
+      "poison_notes": 6115
+    },
+    {
+      "file": "027a2259cd158fbfbac68a4d79b539ad.mid",
+      "song_id": "027a2259cd158fbfbac68a4d79b539ad",
+      "masd_labels": [
+        "Pop_Latin"
+      ],
+      "paired_l1": 0.020243238657712936,
+      "control_l1": 2.003002882003784,
+      "clean_top": "Pop_Latin",
+      "poison_top": "Pop_Latin",
+      "flipped": 0,
+      "clean_notes": 4420,
+      "poison_notes": 4420
+    },
+    {
+      "file": "027ed6dd15cf9ef6d9603a2db99f8a83.mid",
+      "song_id": "027ed6dd15cf9ef6d9603a2db99f8a83",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.3075953423976898,
+      "control_l1": 3.6283888816833496,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 3056,
+      "poison_notes": 3056
+    },
+    {
+      "file": "027eee60e875d9543de1ccffec52730c.mid",
+      "song_id": "027eee60e875d9543de1ccffec52730c",
+      "masd_labels": [
+        "Big_Band"
+      ],
+      "paired_l1": 0.009790784679353237,
+      "control_l1": 2.0118143558502197,
+      "clean_top": "Big_Band",
+      "poison_top": "Big_Band",
+      "flipped": 0,
+      "clean_notes": 5728,
+      "poison_notes": 5728
+    },
+    {
+      "file": "028284eae0af6d7780acdaf1a71f7736.mid",
+      "song_id": "028284eae0af6d7780acdaf1a71f7736",
+      "masd_labels": [
+        "Pop_Latin"
+      ],
+      "paired_l1": 0.31301066279411316,
+      "control_l1": 2.2954137325286865,
+      "clean_top": "Pop_Latin",
+      "poison_top": "Pop_Latin",
+      "flipped": 0,
+      "clean_notes": 9111,
+      "poison_notes": 9111
+    },
+    {
+      "file": "028758de92ec780433c2f1ae02d53da6.mid",
+      "song_id": "028758de92ec780433c2f1ae02d53da6",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.5355798006057739,
+      "control_l1": 1.626316785812378,
+      "clean_top": "Rock_Hard",
+      "poison_top": "Rock_Hard",
+      "flipped": 0,
+      "clean_notes": 4877,
+      "poison_notes": 4877
+    },
+    {
+      "file": "0288100b865eba5ed6d2b27fd3b563dc.mid",
+      "song_id": "0288100b865eba5ed6d2b27fd3b563dc",
+      "masd_labels": [
+        "Rock_College",
+        "Folk_International",
+        "Metal_Alternative"
+      ],
+      "paired_l1": 0.3909401297569275,
+      "control_l1": 4.029763221740723,
+      "clean_top": "Rock_College",
+      "poison_top": "Folk_International",
+      "flipped": 1,
+      "clean_notes": 1149,
+      "poison_notes": 1149
+    },
+    {
+      "file": "028a7092dbc2cae6bda158e6cd27dbef.mid",
+      "song_id": "028a7092dbc2cae6bda158e6cd27dbef",
+      "masd_labels": [
+        "Hip_Hop_Rap",
+        "RnB_Soul",
+        "Rock_Contemporary",
+        "Rock_Contemporary"
+      ],
+      "paired_l1": 2.2446224689483643,
+      "control_l1": 6.012665271759033,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 4960,
+      "poison_notes": 4960
+    },
+    {
+      "file": "0291ed14c7949d254eddbd9daa30637c.mid",
+      "song_id": "0291ed14c7949d254eddbd9daa30637c",
+      "masd_labels": [
+        "Rock_Neo_Psychedelia",
+        "Rock_Neo_Psychedelia"
+      ],
+      "paired_l1": 0.010645434260368347,
+      "control_l1": 2.0133047103881836,
+      "clean_top": "Rock_Neo_Psychedelia",
+      "poison_top": "Rock_Neo_Psychedelia",
+      "flipped": 0,
+      "clean_notes": 5072,
+      "poison_notes": 5072
+    },
+    {
+      "file": "02983c5129f89e2791fd77fad4462d20.mid",
+      "song_id": "02983c5129f89e2791fd77fad4462d20",
+      "masd_labels": [
+        "Big_Band"
+      ],
+      "paired_l1": 0.004804893396794796,
+      "control_l1": 2.023214340209961,
+      "clean_top": "Big_Band",
+      "poison_top": "Big_Band",
+      "flipped": 0,
+      "clean_notes": 3705,
+      "poison_notes": 3705
+    },
+    {
+      "file": "029a8a3d066fd36f8188dc469f3960c6.mid",
+      "song_id": "029a8a3d066fd36f8188dc469f3960c6",
+      "masd_labels": [
+        "Hip_Hop_Rap"
+      ],
+      "paired_l1": 0.035081107169389725,
+      "control_l1": 2.0479979515075684,
+      "clean_top": "Hip_Hop_Rap",
+      "poison_top": "Hip_Hop_Rap",
+      "flipped": 0,
+      "clean_notes": 1695,
+      "poison_notes": 1695
+    },
+    {
+      "file": "02a17d15c639e62528b4cc40b4ba9984.mid",
+      "song_id": "02a17d15c639e62528b4cc40b4ba9984",
+      "masd_labels": [
+        "Metal_Alternative",
+        "Country_Traditional",
+        "Metal_Alternative"
+      ],
+      "paired_l1": 0.5390243530273438,
+      "control_l1": 3.3137118816375732,
+      "clean_top": "Country_Traditional",
+      "poison_top": "Metal_Alternative",
+      "flipped": 1,
+      "clean_notes": 10509,
+      "poison_notes": 10509
+    },
+    {
+      "file": "02a1a66051818d84b31c88a19f981b80.mid",
+      "song_id": "02a1a66051818d84b31c88a19f981b80",
+      "masd_labels": [
+        "Pop_Indie"
+      ],
+      "paired_l1": 0.08019944280385971,
+      "control_l1": 2.135335683822632,
+      "clean_top": "Pop_Indie",
+      "poison_top": "Pop_Indie",
+      "flipped": 0,
+      "clean_notes": 5806,
+      "poison_notes": 5806
+    },
+    {
+      "file": "02a278ead1797fdd152b3866cb099e03.mid",
+      "song_id": "02a278ead1797fdd152b3866cb099e03",
+      "masd_labels": [
+        "Rock_Contemporary",
+        "Rock_Hard"
+      ],
+      "paired_l1": 0.012662879191339016,
+      "control_l1": 3.006826162338257,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 4219,
+      "poison_notes": 4219
+    },
+    {
+      "file": "02a430508429ab7ce2d12ea862a12432.mid",
+      "song_id": "02a430508429ab7ce2d12ea862a12432",
+      "masd_labels": [
+        "Dance",
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.35536718368530273,
+      "control_l1": 2.3678226470947266,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 6831,
+      "poison_notes": 6831
+    },
+    {
+      "file": "02a861b12beb510bc0a3d4a1725579f3.mid",
+      "song_id": "02a861b12beb510bc0a3d4a1725579f3",
+      "masd_labels": [
+        "Dance"
+      ],
+      "paired_l1": 0.06657008081674576,
+      "control_l1": 1.2207636833190918,
+      "clean_top": "Dance",
+      "poison_top": "Dance",
+      "flipped": 0,
+      "clean_notes": 3392,
+      "poison_notes": 3392
+    },
+    {
+      "file": "02ae5fd172e1beb5df78fd0540957bf8.mid",
+      "song_id": "02ae5fd172e1beb5df78fd0540957bf8",
+      "masd_labels": [
+        "Folk_International"
+      ],
+      "paired_l1": 0.10460327565670013,
+      "control_l1": 2.008582592010498,
+      "clean_top": "Folk_International",
+      "poison_top": "Folk_International",
+      "flipped": 0,
+      "clean_notes": 2003,
+      "poison_notes": 2003
+    },
+    {
+      "file": "02b3449d6e4c6e29571b2272e11ab1b8.mid",
+      "song_id": "02b3449d6e4c6e29571b2272e11ab1b8",
+      "masd_labels": [
+        "Pop_Contemporary",
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 2.41850209236145,
+      "control_l1": 1.8445743322372437,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Electronica",
+      "flipped": 1,
+      "clean_notes": 4234,
+      "poison_notes": 4234
+    },
+    {
+      "file": "02b50175151d46b279bc12fc94322d22.mid",
+      "song_id": "02b50175151d46b279bc12fc94322d22",
+      "masd_labels": [
+        "Rock_Hard"
+      ],
+      "paired_l1": 0.0020632133819162846,
+      "control_l1": 2.0037379264831543,
+      "clean_top": "Rock_Hard",
+      "poison_top": "Rock_Hard",
+      "flipped": 0,
+      "clean_notes": 5184,
+      "poison_notes": 5184
+    },
+    {
+      "file": "02b60bc5ed88330a6b4234ad6eaed415.mid",
+      "song_id": "02b60bc5ed88330a6b4234ad6eaed415",
+      "masd_labels": [
+        "Pop_Indie"
+      ],
+      "paired_l1": 0.02222239226102829,
+      "control_l1": 3.0577189922332764,
+      "clean_top": "Pop_Indie",
+      "poison_top": "Pop_Indie",
+      "flipped": 0,
+      "clean_notes": 6410,
+      "poison_notes": 6410
+    },
+    {
+      "file": "02b745ba8962b8cd0b207c94213523fa.mid",
+      "song_id": "02b745ba8962b8cd0b207c94213523fa",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 1.192962408065796,
+      "control_l1": 1.9993072748184204,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Folk_International",
+      "flipped": 1,
+      "clean_notes": 3725,
+      "poison_notes": 3725
+    },
+    {
+      "file": "02b9ba819a83e00a729e418421f4db8e.mid",
+      "song_id": "02b9ba819a83e00a729e418421f4db8e",
+      "masd_labels": [
+        "Rock_Alternative",
+        "Rock_Contemporary",
+        "Metal_Heavy"
+      ],
+      "paired_l1": 0.582676887512207,
+      "control_l1": 1.1243561506271362,
+      "clean_top": "Rock_College",
+      "poison_top": "Hip_Hop_Rap",
+      "flipped": 1,
+      "clean_notes": 2484,
+      "poison_notes": 2484
+    },
+    {
+      "file": "02b9ec374a3dd2142875860215be6713.mid",
+      "song_id": "02b9ec374a3dd2142875860215be6713",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 1.016770839691162,
+      "control_l1": 2.4737465381622314,
+      "clean_top": "Pop_Indie",
+      "poison_top": "Pop_Indie",
+      "flipped": 0,
+      "clean_notes": 16413,
+      "poison_notes": 16413
+    },
+    {
+      "file": "02bb5cbb132f7d3d8a7dc06808f5261d.mid",
+      "song_id": "02bb5cbb132f7d3d8a7dc06808f5261d",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.0005818485515192151,
+      "control_l1": 2.006622076034546,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 5620,
+      "poison_notes": 5620
+    },
+    {
+      "file": "02bcd60d67ce6a8bfdbaefd8e4cb5ff5.mid",
+      "song_id": "02bcd60d67ce6a8bfdbaefd8e4cb5ff5",
+      "masd_labels": [
+        "Rock_Contemporary",
+        "Jazz_Classic"
+      ],
+      "paired_l1": 0.23068588972091675,
+      "control_l1": 4.086468696594238,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 4282,
+      "poison_notes": 4275
+    },
+    {
+      "file": "02bf2f41a1ade20f63475f5538d350b9.mid",
+      "song_id": "02bf2f41a1ade20f63475f5538d350b9",
+      "masd_labels": [
+        "Rock_Hard"
+      ],
+      "paired_l1": 1.0983819961547852,
+      "control_l1": 2.000501871109009,
+      "clean_top": "Rock_Hard",
+      "poison_top": "Experimental",
+      "flipped": 1,
+      "clean_notes": 3322,
+      "poison_notes": 3322
+    },
+    {
+      "file": "02c0797df66a14ee5955a2c79e0c8417.mid",
+      "song_id": "02c0797df66a14ee5955a2c79e0c8417",
+      "masd_labels": [
+        "Grunge_Emo"
+      ],
+      "paired_l1": 0.0048644691705703735,
+      "control_l1": 3.0111353397369385,
+      "clean_top": "Grunge_Emo",
+      "poison_top": "Grunge_Emo",
+      "flipped": 0,
+      "clean_notes": 4616,
+      "poison_notes": 4616
+    },
+    {
+      "file": "02c32ddcd8cdab41ac60db75e922397f.mid",
+      "song_id": "02c32ddcd8cdab41ac60db75e922397f",
+      "masd_labels": [
+        "Dance"
+      ],
+      "paired_l1": 1.7402677536010742,
+      "control_l1": 1.7455615997314453,
+      "clean_top": "Dance",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 1,
+      "clean_notes": 10397,
+      "poison_notes": 10397
+    },
+    {
+      "file": "02c5537e9e2ff5a55e70d711bd95d354.mid",
+      "song_id": "02c5537e9e2ff5a55e70d711bd95d354",
+      "masd_labels": [
+        "Pop_Contemporary"
+      ],
+      "paired_l1": 0.0005880242679268122,
+      "control_l1": 2.0007376670837402,
+      "clean_top": "Pop_Contemporary",
+      "poison_top": "Pop_Contemporary",
+      "flipped": 0,
+      "clean_notes": 6106,
+      "poison_notes": 6106
+    },
+    {
+      "file": "02c9c7415fde0592a87e67d02898b938.mid",
+      "song_id": "02c9c7415fde0592a87e67d02898b938",
+      "masd_labels": [
+        "Rock_Contemporary",
+        "Experimental",
+        "Experimental"
+      ],
+      "paired_l1": 0.508203387260437,
+      "control_l1": 0.593096137046814,
+      "clean_top": "Rock_Contemporary",
+      "poison_top": "Rock_Contemporary",
+      "flipped": 0,
+      "clean_notes": 3700,
+      "poison_notes": 3700
+    }
+  ]
+}

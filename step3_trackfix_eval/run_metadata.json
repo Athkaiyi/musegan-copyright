@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-10-22T00:08:32.451761",
+  "project_root": "/gpfs/work/int/yuxuanliu2204/Group_1_MuseGAN",
+  "step2_root": "step2_trackfix_eval",
+  "step3_root": "step3_trackfix_eval",
+  "experiments": [
+    "exp_db_p0",
+    "exp_db_pc_p0",
+    "exp_db_pp_p1",
+    "exp_db_pp_p5",
+    "exp_db_pp_p10",
+    "exp_db_pp_p20",
+    "exp_db_pc_pp_p1",
+    "exp_db_pc_pp_p5",
+    "exp_db_pc_pp_p10",
+    "exp_db_pc_pp_p20",
+    "exp_db_pc_pp_p10_t25_n5",
+    "exp_db_pc_pp_p10_t50_n5",
+    "exp_db_pc_pp_p10_t100_n3",
+    "exp_db_pc_pp_p10_t100_n8",
+    "exp_db_pc_pp_p10_t100_n10",
+    "exp_db_pc_pp_p10_t200_n5"
+  ],
+  "seed": 1234,
+  "protected_clean_count": 77,
+  "paired_manifest_count": 77
+}

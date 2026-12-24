@@ -1,0 +1,9 @@
+{
+  "generation_success_count": 16,
+  "evaluation_success_count": 16,
+  "total_experiments": 16,
+  "generation_status_csv": "step2_trackfix_eval/generation_status.csv",
+  "evaluation_all_csv": "step2_trackfix_eval/evaluation_all.csv",
+  "experiment_mapping_csv": "step2_trackfix_eval/experiment_mapping_step2.csv",
+  "report_path": "step2_trackfix_eval/STEP2_REPORT.md"
+}

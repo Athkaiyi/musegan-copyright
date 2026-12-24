@@ -1,0 +1,17 @@
+exp_name,sampled_midi_count,avg_active_tracks,avg_empty_track_rate,instrument_0_note_share,dominant_track_id,notes
+exp_db_p0,50,5.0,0.0,0.19146652999212058,4,sample<=50
+exp_db_pc_p0,50,5.0,0.0,0.22774025899849107,0,sample<=50
+exp_db_pp_p1,50,5.0,0.0,0.18659622358622877,4,sample<=50
+exp_db_pp_p5,50,5.0,0.0,0.18305152091113594,4,sample<=50
+exp_db_pp_p10,50,5.0,0.0,0.16946786772310546,4,sample<=50
+exp_db_pp_p20,50,5.0,0.0,0.19400967733435895,2,sample<=50
+exp_db_pc_pp_p1,50,5.0,0.0,0.18903093718578423,4,sample<=50
+exp_db_pc_pp_p5,50,5.0,0.0,0.19432117391979817,4,sample<=50
+exp_db_pc_pp_p10,50,5.0,0.0,0.24662147890523292,0,sample<=50
+exp_db_pc_pp_p20,50,5.0,0.0,0.14994009035621958,4,sample<=50
+exp_db_pc_pp_p10_t25_n5,50,5.0,0.0,0.19407391381240172,4,sample<=50
+exp_db_pc_pp_p10_t50_n5,50,5.0,0.0,0.14856808405619393,1,sample<=50
+exp_db_pc_pp_p10_t100_n3,50,5.0,0.0,0.21503664656793106,4,sample<=50
+exp_db_pc_pp_p10_t100_n8,50,5.0,0.0,0.19546013052788466,4,sample<=50
+exp_db_pc_pp_p10_t100_n10,50,5.0,0.0,0.20921588801170535,2,sample<=50
+exp_db_pc_pp_p10_t200_n5,50,5.0,0.0,0.2137224976336106,0,sample<=50

@@ -1,0 +1,52 @@
+# protect dose. One training seed. Samples are not written during training.
+n_jobs: 8
+log_loss_steps: 50
+save_samples_steps: 0
+save_summaries_steps: 0
+save_checkpoint_steps: 5000
+evaluate_steps: 0
+
+data_source: npz
+data_filename: /tmp/yuxuanliu2204_protect_3312586/protect_r10_s1.npz
+use_random_transpose: false
+use_train_test_split: false
+
+seed: 1
+steps: 50000
+batch_size: 16
+n_dis_updates_per_gen_update: 3
+
+initial_learning_rate: 0.0002
+use_learning_rate_decay: true
+learning_rate_schedule:
+  start: 30000
+  end: 50000
+  end_value: 0.0
+adam:
+  beta1: 0.5
+  beta2: 0.9
+
+gan_loss_type: wasserstein
+use_gradient_penalties: true
+
+use_slope_annealing: false
+slope_schedule:
+  end_value: 5.0
+  start: 10000
+  end: ~
+
+sample_grid: [8, 8]
+save_array_samples: false
+save_image_samples: false
+save_pianoroll_samples: false
+midi:
+  lowest_pitch: 24
+  programs: [0, 33, 25, 48, 0]
+  is_drums: [1, 0, 0, 0, 0]
+  tempo: 100
+colormap:
+  - [1., 0., 0.]
+  - [1., .5, 0.]
+  - [0., 1., 0.]
+  - [0., 0., 1.]
+  - [0., .5, 1.]

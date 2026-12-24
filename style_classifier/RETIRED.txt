@@ -1,0 +1,2 @@
+这套自写卷积分类器不再作为风格指标。后续使用 third_party/muzic/musicbert 里的官方 MusicBERT。
+本目录的代码、metrics.json 和 dose_scores.csv 保留，作为已经完成的先导记录。

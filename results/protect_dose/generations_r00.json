@@ -1,0 +1,51 @@
+{
+  "checkpoint": "results/musicbert_masd/checkpoint_last_genre_masd_2_checkpoint_last_musicbert_small.pt",
+  "fold": 2,
+  "collapse_share": 0.8,
+  "collapsed": false,
+  "groups": [
+    {
+      "name": "protect_r00_s0",
+      "num": 200,
+      "top_class": "Pop_Latin",
+      "top_share": 0.78,
+      "collapsed": false,
+      "mean_max_probability": 0.17099353671073914,
+      "mean_probability": {
+        "Pop_Contemporary": 0.044322796165943146,
+        "Rock_Contemporary": 0.0001078915229300037,
+        "Rock_Hard": 0.020342497155070305,
+        "Country_Traditional": 2.266463297928567e-06,
+        "Dance": 0.0011916628573089838,
+        "Pop_Indie": 6.626397862419253e-06,
+        "Rock_College": 3.417733012156532e-07,
+        "Metal_Alternative": 2.989648464790662e-06,
+        "Pop_Latin": 0.13684821128845215,
+        "Hip_Hop_Rap": 0.0022843526676297188,
+        "Folk_International": 0.005060258321464062,
+        "Rock_Alternative": 5.732175850425847e-06,
+        "Experimental": 6.425739229598548e-06,
+        "Electronica": 0.010217756032943726,
+        "RnB_Soul": 0.0002578837738838047,
+        "Rock_Neo_Psychedelia": 2.9216193070169538e-05,
+        "Gospel": 1.4982216271164361e-05,
+        "Jazz_Classic": 2.3736271032248624e-05,
+        "Big_Band": 0.005147892981767654,
+        "Grunge_Emo": 1.1080664990004152e-06,
+        "Metal_Heavy": 0.00019433854322414845,
+        "Metal_Death": 2.0971074263798073e-06,
+        "Blues_Contemporary": 1.4776665580029658e-07,
+        "Reggae": 4.4010765122948214e-05,
+        "Punk": 3.147418055959861e-06
+      },
+      "top_counts": {
+        "Pop_Contemporary": 22,
+        "Rock_Hard": 18,
+        "Pop_Latin": 156,
+        "Electronica": 3,
+        "Big_Band": 1
+      },
+      "median_notes": 1639.0
+    }
+  ]
+}
